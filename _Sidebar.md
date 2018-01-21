@@ -1,2 +1,2 @@
-Install instructions
-Examples
+* Install instructions
+* Examples
